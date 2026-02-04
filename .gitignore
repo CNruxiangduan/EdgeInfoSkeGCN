@@ -1,0 +1,8 @@
+# 忽略 results 文件夹
+results/
+
+# 忽略所有以 exp 开头的文件夹
+exp*/
+# 忽略 Python 编译文件和缓存目录
+*.pyc
+__pycache__/

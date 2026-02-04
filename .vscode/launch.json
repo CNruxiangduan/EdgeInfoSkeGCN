@@ -1,0 +1,22 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Python: Debug NTU-RGBD Training",
+            "type": "python", // 这里的类型必须是 python (以前版本可能是 python-debug)
+            "request": "launch",
+            "program": "${workspaceFolder}/main.py",
+            "console": "integratedTerminal",
+            "justMyCode": true, // 设置为 false 可以进入第三方库(如 pytorch)内部调试
+            "cwd": "${workspaceFolder}", // 确保工作目录在项目根目录
+            "args": [
+                "--config", "config/base/nturgbd-cross-subject/hyper_joint.yaml",
+                "--work-dir", "./exp",
+                "--device", "0"
+            ],
+            "env": {
+                "CUDA_VISIBLE_DEVICES": "0" // 可选：强制指定显卡，防止占用其他卡
+            }
+        }
+    ]
+}
